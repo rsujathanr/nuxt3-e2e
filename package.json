@@ -1,0 +1,24 @@
+{
+  "name": "nuxt3-e2e",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "wiremock:up": "docker-compose up -d",
+    "wiremock:down": "docker-compose down"
+  },
+  "dependencies": {
+    "nuxt": "^3.11.0",
+    "ui-lib": "github:rsujathanr/ui-lib",
+    "vue": "^3.4.0",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "latest",
+    "@playwright/test": "^1.44.0",
+    "typescript": "^5.4.0"
+  }
+}
